@@ -3,7 +3,23 @@ from config import SUPPORT_GROUP_LINK, SUPPORT_CHANNEL_LINK, BOT_ADD_LINK, WEBSI
 
 
 # ═══════════════════════════════════════════════
-# MAIN MENU
+# 🆘 SUPPORT BOT — NEW
+# ═══════════════════════════════════════════════
+SUPPORT_BOT_USERNAME = "astralXsuportBot"
+SUPPORT_BOT_NAME = "˹𝐀𝐬𝐭𝐫𝐚𝐥 ꭙ 𝐒𝐮𝐩𝐩𝐨𝐫𝐭˼"
+SUPPORT_BOT_LINK = f"https://t.me/{SUPPORT_BOT_USERNAME}"
+
+
+def support_kb():
+    """Keyboard for /support command and Support button."""
+    return InlineKeyboardMarkup(inline_keyboard=[
+        [InlineKeyboardButton(text="🚀 ᴄʟɪᴄᴋ ʜᴇʀᴇ", url=SUPPORT_BOT_LINK)],
+        [InlineKeyboardButton(text=SUPPORT_BOT_NAME, url=SUPPORT_BOT_LINK)],
+    ])
+
+
+# ═══════════════════════════════════════════════
+# MAIN MENU (UNCHANGED)
 # ═══════════════════════════════════════════════
 def main_menu_kb():
     return InlineKeyboardMarkup(inline_keyboard=[
