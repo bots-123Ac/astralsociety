@@ -44,6 +44,7 @@ HANDLER_MODULE_NAMES = [
     "handlers.luckydoor",
     "handlers.bombdefuse",
     "handlers.tgames",
+    "handlers.support",     # ← NEW (added before admin)
     "handlers.admin",       # MUST BE LAST
 ]
 
